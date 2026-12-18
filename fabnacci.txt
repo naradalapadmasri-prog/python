@@ -1,0 +1,6 @@
+x=int(input("enter value of x:"))
+print("fibanacci series:")
+a,b=0,1
+while a<8:
+      print(a)
+      a,b=b, a+b

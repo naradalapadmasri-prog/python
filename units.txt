@@ -1,0 +1,18 @@
+m =int(input("enter units:"))#70
+match m:
+    case m if m<100:
+        bill=m*3
+    
+    case m if m<200:
+        bill=100*3+(m-100)*3.5
+    
+    case m if m<300:
+        bill=100*3+200*3.5+(m-200)*4
+    
+    case m if m<700:
+        bill=100*3+200*3.5+300*4+(m-400)*5
+     
+    case _:
+        bill=100*3+100*3.5+200*4+300*4.5+(m-700)*5
+	
+print("bill amount:" ,bill)
